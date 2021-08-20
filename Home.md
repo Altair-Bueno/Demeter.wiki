@@ -10,9 +10,9 @@ it's configuration is backed up on the remote server)
 - Remote Git server on GitHub. You can choose any different provider, or even 
 create your own. It can be private or public, but make sure you don't store 
 any sensible data. If you make your repo public, it's faster to restore your 
-data (no need for login, just run the script)
+data (no need to login, just run the script)
 
-Once you decided what fits you, it's time to create our repo. This are the 
+Once you decided what fits you, it's time to create our repo. Here are the 
 steps for my configuration:
 
 # Creating the backup folder
