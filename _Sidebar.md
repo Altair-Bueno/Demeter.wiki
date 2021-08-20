@@ -1,4 +1,4 @@
-# [[Home]]
-# [[Getting-started]]
-# [[Storing-dot-files]]
-# [[Final-touches]]
+### [[Home]]
+### [[Getting-started]]
+### [[Storing-dot-files]]
+### [[Final-touches]]
