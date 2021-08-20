@@ -1,4 +1,4 @@
-### [Home](Home.md)
+### [[Home]]
 ### [Getting started](Getting-started.md)
 ### [Storing dot files](Storing-dot-files)
 ### [Final touches](Final-touches)
