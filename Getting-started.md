@@ -32,5 +32,3 @@ Great!! We have our backup folder created. If you didn't understand what we
 did, we created a "Demeter" folder on `$HOME` and initialised a git 
 repository. Then we added a readme file and published our changes.
 
-
-
