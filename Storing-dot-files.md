@@ -1,6 +1,8 @@
 # Introduction
 
-`dot files` are the most commonly used method to store user configuration for command line utilities. They are commonly found on the user's `$HOME` directory. You can check all config files on you user's directory by running:
+`dot files` are the most commonly used method to store user configuration for 
+command line utilities. They are commonly found on the user's `$HOME` 
+directory. You can check all config files on you user's directory by running:
 
 ```bash
 ls -al | egrep "^[^d]"
@@ -32,5 +34,70 @@ lrwxr-xr-x    1 compux72  staff      37 20 ago 12:59 .zshrc
 
 # Selecting your files
 
-First of all, we need to choose what files we want to store on our backup. Not all files listed are important: for example, the `.zcompdump` is used as cache for zsh completion, while the `.vimrc` is used for storing `vim` configurations. Between those two, `.vimrc` looks more interesting. Take notes of what files are important for you. Check on [Google if X file is important](https://letmegooglethat.com/?q=.vimrc+what+is+it)
+First of all, we need to choose what files we want to store on our backup. Not 
+all files listed are important: for example, the `.zcompdump` is used as cache 
+for zsh completion, while the `.vimrc` is used for storing `vim` configurations. 
+Between those two, `.vimrc` looks more interesting. Take notes of what files 
+are important for you. Check on [Google if X file is important](https://letmegooglethat.com/?q=.vimrc+what+is+it)
 
+# Checking the files
+
+It is important to check every file for sensible data. Some files, such as
+`.gitconfig` my contain user [e-mails, passwords or tokens](https://stackoverflow.com/questions/35942754/how-to-save-username-and-password-in-git)
+Store the sensible data elsewere or do not upload that file!!
+
+# Setting up `restore.sh` 
+
+There is a file called `restore.sh` that needs to be updated with your backup 
+configuration. Download it into the root of your backup folder. Open it with 
+a text editor like Visual Studio Code, Vim or Nano and change this values:
+
+```bash
+# Remote VCS
+export REMOTE_URL=""
+# Where is the backup folder
+export DEMETER=""
+```
+
+# Moving the dot files
+
+Now we need to create a separate folder inside our backup repo called 'backup'
+This name cannot be changed:
+
+```bash
+cd "$HOME/Demeter"
+mkdir backup
+```
+
+Now coppy all files you want to backup into the destination folder
+
+# Creating links
+
+You may have noticed that moving your config files out of the `$HOME` folder
+resets your system configuration. To fix this, we need to **link** our config 
+files with our backup folder. Just run the `restore.sh` script
+
+```bash
+chmod +x restore.sh
+./restore.sh
+```
+
+Check the script output for any errors. To check if it was successful, compare 
+this command output with your backup folder
+
+```bash
+ls -la "$HOME"  | grep "Demeter/backup" 
+```
+
+It should look something like this. Notice the "->" (links)
+
+```text
+lrwxr-xr-x    1 compux72  staff      44 20 ago 12:59 .bash_profile -> /Users/compux72/Demeter/backup/.bash_profile
+lrwxr-xr-x    1 compux72  staff      41 20 ago 12:59 .gitconfig -> /Users/compux72/Demeter/backup/.gitconfig
+lrwxr-xr-x    1 compux72  staff      60 20 ago 12:59 .iterm2_shell_integration.zsh -> /Users/compux72/Demeter/backup/.iterm2_shell_integration.zsh
+lrwxr-xr-x    1 compux72  staff      40 20 ago 12:59 .p10k.zsh -> /Users/compux72/Demeter/backup/.p10k.zsh
+lrwxr-xr-x    1 compux72  staff      37 20 ago 12:59 .vimrc -> /Users/compux72/Demeter/backup/.vimrc
+lrwxr-xr-x    1 compux72  staff      40 20 ago 12:59 .zprofile -> /Users/compux72/Demeter/backup/.zprofile
+lrwxr-xr-x    1 compux72  staff      38 20 ago 12:59 .zshenv -> /Users/compux72/Demeter/backup/.zshenv
+lrwxr-xr-x    1 compux72  staff      37 20 ago 12:59 .zshrc -> /Users/compux72/Demeter/backup/.zshrc
+```
