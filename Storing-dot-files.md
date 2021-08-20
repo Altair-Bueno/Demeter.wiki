@@ -8,28 +8,28 @@ directory. You can check all config files on you user's directory by running:
 ls -al | egrep "^[^d]"
 ```
 ```text
--rw-r--r--@   1 compux72  staff     266 13 may  2020 .489429.padl
--r--------    1 compux72  staff       7 17 jul  2019 .CFUserTextEncoding
--rw-r--r--@   1 compux72  staff   30724 20 ago 13:38 .DS_Store
--rw-------@   1 compux72  staff     318 24 jun 17:39 .Xauthority
--rw-------    1 compux72  staff       7 20 ago 18:12 .bash_history
-lrwxr-xr-x    1 compux72  staff      44 20 ago 12:59 .bash_profile
-lrwxr-xr-x    1 compux72  staff      41 20 ago 12:59 .gitconfig
--rw-r--r--@   1 compux72  staff      82 19 mar 12:18 .gitflow_export
--rw-r--r--@   1 compux72  staff      13 24 feb 01:00 .gitignore_global
--rw-r--r--@   1 compux72  staff      27 24 feb 01:00 .hgignore_global
-lrwxr-xr-x    1 compux72  staff      60 20 ago 12:59 .iterm2_shell_integration.zsh
--rw-------    1 compux72  staff     544 17 ago 15:36 .lesshst
-lrwxr-xr-x    1 compux72  staff      40 20 ago 12:59 .p10k.zsh
--rw-r--r--@   1 compux72  staff     173 31 jul 12:44 .profile
--rw-------    1 compux72  staff   16329 20 ago 13:39 .viminfo
-lrwxr-xr-x    1 compux72  staff      37 20 ago 12:59 .vimrc
--rw-r--r--    1 compux72  staff   48026 15 ago 20:37 .zcompdump
--rw-r--r--    1 compux72  staff   48553 20 ago 13:40 .zcompdump-Core's MacBook Pro-5.8
-lrwxr-xr-x    1 compux72  staff      40 20 ago 12:59 .zprofile
--rw-------    1 compux72  staff  261667 20 ago 19:07 .zsh_history
-lrwxr-xr-x    1 compux72  staff      38 20 ago 12:59 .zshenv
-lrwxr-xr-x    1 compux72  staff      37 20 ago 12:59 .zshrc
+-rw-r--r--@   1 altair-bueno  staff     266 13 may  2020 .489429.padl
+-r--------    1 altair-bueno  staff       7 17 jul  2019 .CFUserTextEncoding
+-rw-r--r--@   1 altair-bueno  staff   30724 20 ago 13:38 .DS_Store
+-rw-------@   1 altair-bueno  staff     318 24 jun 17:39 .Xauthority
+-rw-------    1 altair-bueno  staff       7 20 ago 18:12 .bash_history
+lrwxr-xr-x    1 altair-bueno  staff      44 20 ago 12:59 .bash_profile
+lrwxr-xr-x    1 altair-bueno  staff      41 20 ago 12:59 .gitconfig
+-rw-r--r--@   1 altair-bueno  staff      82 19 mar 12:18 .gitflow_export
+-rw-r--r--@   1 altair-bueno  staff      13 24 feb 01:00 .gitignore_global
+-rw-r--r--@   1 altair-bueno  staff      27 24 feb 01:00 .hgignore_global
+lrwxr-xr-x    1 altair-bueno  staff      60 20 ago 12:59 .iterm2_shell_integration.zsh
+-rw-------    1 altair-bueno  staff     544 17 ago 15:36 .lesshst
+lrwxr-xr-x    1 altair-bueno  staff      40 20 ago 12:59 .p10k.zsh
+-rw-r--r--@   1 altair-bueno  staff     173 31 jul 12:44 .profile
+-rw-------    1 altair-bueno  staff   16329 20 ago 13:39 .viminfo
+lrwxr-xr-x    1 altair-bueno  staff      37 20 ago 12:59 .vimrc
+-rw-r--r--    1 altair-bueno  staff   48026 15 ago 20:37 .zcompdump
+-rw-r--r--    1 altair-bueno  staff   48553 20 ago 13:40 .zcompdump-Core's MacBook Pro-5.8
+lrwxr-xr-x    1 altair-bueno  staff      40 20 ago 12:59 .zprofile
+-rw-------    1 altair-bueno  staff  261667 20 ago 19:07 .zsh_history
+lrwxr-xr-x    1 altair-bueno  staff      38 20 ago 12:59 .zshenv
+lrwxr-xr-x    1 altair-bueno  staff      37 20 ago 12:59 .zshrc
 ```
 
 # Selecting your files
@@ -92,12 +92,12 @@ ls -la "$HOME"  | grep "Demeter/backup"
 It should look something like this. Notice the "->" (links)
 
 ```text
-lrwxr-xr-x    1 compux72  staff      44 20 ago 12:59 .bash_profile -> /Users/compux72/Demeter/backup/.bash_profile
-lrwxr-xr-x    1 compux72  staff      41 20 ago 12:59 .gitconfig -> /Users/compux72/Demeter/backup/.gitconfig
-lrwxr-xr-x    1 compux72  staff      60 20 ago 12:59 .iterm2_shell_integration.zsh -> /Users/compux72/Demeter/backup/.iterm2_shell_integration.zsh
-lrwxr-xr-x    1 compux72  staff      40 20 ago 12:59 .p10k.zsh -> /Users/compux72/Demeter/backup/.p10k.zsh
-lrwxr-xr-x    1 compux72  staff      37 20 ago 12:59 .vimrc -> /Users/compux72/Demeter/backup/.vimrc
-lrwxr-xr-x    1 compux72  staff      40 20 ago 12:59 .zprofile -> /Users/compux72/Demeter/backup/.zprofile
-lrwxr-xr-x    1 compux72  staff      38 20 ago 12:59 .zshenv -> /Users/compux72/Demeter/backup/.zshenv
-lrwxr-xr-x    1 compux72  staff      37 20 ago 12:59 .zshrc -> /Users/compux72/Demeter/backup/.zshrc
+lrwxr-xr-x    1 altair-bueno  staff      44 20 ago 12:59 .bash_profile -> /Users/altair-bueno/Demeter/backup/.bash_profile
+lrwxr-xr-x    1 altair-bueno  staff      41 20 ago 12:59 .gitconfig -> /Users/altair-bueno/Demeter/backup/.gitconfig
+lrwxr-xr-x    1 altair-bueno  staff      60 20 ago 12:59 .iterm2_shell_integration.zsh -> /Users/altair-bueno/Demeter/backup/.iterm2_shell_integration.zsh
+lrwxr-xr-x    1 altair-bueno  staff      40 20 ago 12:59 .p10k.zsh -> /Users/altair-bueno/Demeter/backup/.p10k.zsh
+lrwxr-xr-x    1 altair-bueno  staff      37 20 ago 12:59 .vimrc -> /Users/altair-bueno/Demeter/backup/.vimrc
+lrwxr-xr-x    1 altair-bueno  staff      40 20 ago 12:59 .zprofile -> /Users/altair-bueno/Demeter/backup/.zprofile
+lrwxr-xr-x    1 altair-bueno  staff      38 20 ago 12:59 .zshenv -> /Users/altair-bueno/Demeter/backup/.zshenv
+lrwxr-xr-x    1 altair-bueno  staff      37 20 ago 12:59 .zshrc -> /Users/altair-bueno/Demeter/backup/.zshrc
 ```
