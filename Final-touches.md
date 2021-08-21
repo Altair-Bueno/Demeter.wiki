@@ -9,7 +9,7 @@ instructions
 
 ```bash
 git add -a 
-git commit -m "First backup completed"
+git commit -am "First backup completed"
 ```
 
 Every time you make any changes to your config files, you'll need to upload 
